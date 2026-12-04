@@ -96,18 +96,26 @@ const Digest = () => {
                   <a href="#"><cite title="Source Title"><blockquote>
                   <div>
                    <img src={sod_1} alt="" className="cardHero" /><br></br>
-                   <img src={sod_2} alt="" className="cardHero" /><br></br>
+                   {/* <img src={sod_2} alt="" className="cardHero" /><br></br>
                    <img src={sod_3} alt="" className="cardHero" /><br></br>
                    <img src={sod_4} alt="" className="cardHero" /><br></br>
                    <img src={sod_5} alt="" className="cardHero" /><br></br>
                    <img src={sod_6} alt="" className="cardHero" /><br></br>
                    <img src={sod_7} alt="" className="cardHero" /><br></br>
-                   <img src={sod_8} alt="" className="cardHero" />
+                   <img src={sod_8} alt="" className="cardHero" /> */}
                   
                    
                   </div>
                 </blockquote></cite></a>
                   </footer>
+                </blockquote>
+
+                   <blockquote className="blockquote text-right">
+                  <footer className="blockquote-footer">
+                  <a href="https://docs.google.com/document/d/1sxdFUpxU5CRXyoW_8ganASpji4Gzyodm/edit?usp=sharing&ouid=104991853798134703900&rtpof=true&sd=true"><cite title="Source Title">
+День відкритих дверей (фото з заходу)<blockquote>
+                                 </blockquote></cite></a>
+                  </footer>                
                 </blockquote>
 
                
