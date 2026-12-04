@@ -7,6 +7,16 @@ const EstimatesAndFinancialStatements = () => {
 
       <div className="section__grid">
 
+         <a target="_blank" rel="noreferrer" href="https://drive.google.com/file/d/1ZXW3cqWTO0bgyu7oweK7Vy4oWB_U1Mo_/view?usp=sharing">
+          <div className="section__box">
+            <div className="section__content">
+              <h3>Клікни, щоби читати</h3>
+
+              <p>Обгрунтування комплект обладнання ДК 021 2015 09330000 1 Сонячна енергія</p>
+            </div>
+          </div>
+        </a>
+
         <a target="_blank" rel="noreferrer" href="https://drive.google.com/file/d/1gXzIh2RolbTBgH51gTluqz2GcYUfuhrd/view?usp=sharing">
           <div className="section__box">
             <div className="section__content">
