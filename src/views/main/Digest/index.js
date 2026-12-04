@@ -39,12 +39,88 @@ import cyber from './cyber_hygiene.png';
 import cyber_p from './cyber_police.jpg';
 import cyber_m from './cyber_month.png';
 import school_open_day from './school_open_day.png';
+import sod_1 from './sod_1.jpg';
+import sod_2 from './sod_2.jpg';
+import sod_3 from './sod_3.jpg';
+import sod_4 from './sod_4.jpg';
+import sod_5 from './sod_5.jpg';
+import sod_6 from './sod_6.jpg';
+import sod_7 from './sod_7.jpg';
+import sod_8 from './sod_8.jpg';
 
 
 const Digest = () => {
   return (
     <React.Fragment>
       <div className="article__wrapper">
+
+                       <div className="cardWrapper">
+          <Col md={12}>
+            <Card>
+              <Card.Header>
+                <Card.Title as="h5">04.12.2026</Card.Title>
+                
+              </Card.Header>
+              <Card.Body>
+
+              <blockquote>
+                  <div>
+                  
+          <div className="section__box">
+            <div className="section__content">
+              <h3>Клікни, щоби читати</h3>
+
+              <p>День відкритих дверей у Ліцеї №20: обираємо майбутнє разом!<br></br><br></br>
+
+4 грудня у нашому закладі відбувся День відкритих дверей, присвячений ознайомленню майбутніх вступників та їхніх батьків із можливостями навчання в академічному ліцеї.
+Захід став важливим кроком у діалозі між закладом освіти, учнями та батьківською громадськістю в контексті впровадження реформи профільної середньої освіти. Особливу увагу було приділено майбутній профілізації навчання, можливостям вибору освітньої траєкторії відповідно до інтересів, здібностей та життєвих планів кожного учня.
+Важливою складовою заходу стало живе спілкування, адже свідомий вибір майбутнього освітнього шляху потребує не лише інформації, а й довіри та взаєморозуміння.
+Дякуємо за зацікавленість, активність та відкритість до діалогу.<br></br><br></br>
+
+Ліцей №20 — створюємо можливості сьогодні, щоб упевнено будувати майбутнє завтра!​</p>
+            </div>
+          </div>
+       
+                  </div>
+                </blockquote>
+           
+             
+                
+              <br></br>
+
+             
+
+
+               <blockquote className="blockquote text-right">
+                  <footer className="blockquote-footer">
+                  <a href="#"><cite title="Source Title"><blockquote>
+                  <div>
+                   <img src={sod_1} alt="" className="cardHero" /><br></br>
+                   <img src={sod_2} alt="" className="cardHero" /><br></br>
+                   <img src={sod_3} alt="" className="cardHero" /><br></br>
+                   <img src={sod_4} alt="" className="cardHero" /><br></br>
+                   <img src={sod_5} alt="" className="cardHero" /><br></br>
+                   <img src={sod_6} alt="" className="cardHero" /><br></br>
+                   <img src={sod_7} alt="" className="cardHero" /><br></br>
+                   <img src={sod_8} alt="" className="cardHero" />
+                  
+                   
+                  </div>
+                </blockquote></cite></a>
+                  </footer>
+                </blockquote>
+
+               
+
+                 
+
+               
+
+              </Card.Body>
+            </Card>
+          </Col>
+
+      </div>
 
                  <div className="cardWrapper">
           <Col md={12}>
